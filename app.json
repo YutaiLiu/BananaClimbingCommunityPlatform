@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Banana Climbing",
+    "slug": "banana-climbing-community",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "bananaclimbing",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "platforms": ["ios", "android"],
+    "ios": {
+      "bundleIdentifier": "com.bananaclimbing.community",
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.bananaclimbing.community"
+    }
+  }
+}
